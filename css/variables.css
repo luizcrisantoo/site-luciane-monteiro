@@ -1,0 +1,33 @@
+/* Paleta extraída do logo da Luciane Monteiro (verde folha + verde-limão da maçã) */
+:root {
+  --brand: #3f7d57;          /* verde do logo */
+  --brand-strong: #2f6a46;   /* botões: contraste AA com texto branco */
+  --brand-deep: #24523a;
+  --lime: #c2d25a;           /* verde-limão da maçã */
+  --wine: #1f4231;           /* títulos (mantém o nome da variável do template) */
+  --wine-deep: #16301f;
+
+  /* rampa de fundos: clara -> escura */
+  --bg-1: #fafbf5;
+  --bg-2: #f2f6e7;
+  --bg-3: #e7efd8;
+  --bg-4: #d9e6c6;
+  --bg-5: #2f5e43;
+  --bg-6: #244a35;
+  --bg-7: #183324;
+
+  --text: #22332a;
+  --text-muted: #4f6157;
+  --text-on-dark: #f3f8ee;
+  --text-on-dark-muted: #d3e2c8;
+  --line: #dbe5cf;
+
+  --font-title: 'Lora', Georgia, 'Times New Roman', serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+
+  --radius: 18px;
+  --radius-lg: 28px;
+  --shadow: 0 10px 30px rgba(31, 66, 49, .10);
+  --container: 1160px;
+  --section-y: clamp(44px, 5vw, 68px);
+}
