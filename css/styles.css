@@ -257,3 +257,8 @@ p { margin: 0 0 1em; }
 .mode { display: flex; flex-wrap: wrap; gap: 10px; margin: 0 0 22px; }
 .mode .chip { background: rgba(255,255,255,.1); border-color: rgba(255,255,255,.2); color: #fff; }
 .about .eyebrow { color: var(--brand-deep); }
+
+/* Link de WhatsApp por condição (padrão) */
+.symptom > div { display: flex; flex-direction: column; height: 100%; }
+.symptom__cta { margin-top: auto; padding-top: 12px; font-weight: 700; font-size: .92rem; color: var(--brand-strong); text-decoration: none; }
+.symptom__cta:hover { text-decoration: underline; }
